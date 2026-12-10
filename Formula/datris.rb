@@ -3,8 +3,8 @@ class Datris < Formula
 
   desc "CLI for Datris, the data control plane for AI agents"
   homepage "https://datris.ai"
-  url "https://files.pythonhosted.org/packages/source/d/datris-mcp-server/datris_mcp_server-1.66.0.tar.gz"
-  sha256 "09db29abb4817c97fe703969ebc4b5520cb4175dd8d11902c9a59f91908bc6ed"
+  url "https://files.pythonhosted.org/packages/source/d/datris-mcp-server/datris_mcp_server-1.67.0.tar.gz"
+  sha256 "cb42397fa1a7e0920cabf473da5442779bd77cb7c17bc6f4428510fd3d2df1f4"
   license "Apache-2.0"
 
   depends_on "python@3.12"
